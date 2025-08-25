@@ -1,0 +1,297 @@
+﻿#;Team;;Points;GP;Wins;Draws;Losses;GD;GF;GA;;Player;;Postion;Team;Logo;Goals;Assists;MVP;TOTW
+1;Obraz;Bournemouth;3;2;1;0;1;-1;3;4;;Obraz;Hugo Ekitike;Striker;Liverpool;Obraz;2;1;0;0
+2;Obraz;Arsenal;6;2;2;0;0;6;6;0;;Obraz;Alexis Mac Allister;Midfielder;Liverpool;Obraz;0;1;0;0
+3;Obraz;Aston Villa;1;2;0;1;1;-1;0;1;;Obraz;Cody Gakpo;Midfielder;Liverpool;Obraz;1;2;0;1
+4;Obraz;Brentford;3;2;1;0;1;-1;2;3;;Obraz;Antoine Semenyo;Midfielder;Bournemouth;Obraz;2;1;1;0
+5;Obraz;Brighton;1;2;0;1;1;-2;1;3;;Obraz;David Brooks;Midfielder;Bournemouth;Obraz;0;1;0;0
+6;Obraz;Burnley;3;2;1;0;1;-1;2;3;;Obraz;Hamed Junior Traore;Midfielder;Bournemouth;Obraz;0;1;0;0
+7;Obraz;Chelsea;4;2;1;1;0;4;5;1;;Obraz;Federico Chiesa;Striker;Liverpool;Obraz;1;0;0;0
+8;Obraz;Crystal Palace;2;2;0;2;0;0;1;1;;Obraz;Mohamed Salah;Midfielder;Liverpool;Obraz;1;1;0;0
+9;Obraz;Everton;3;2;1;0;1;1;2;1;;Obraz;Wataru Endo;Midfielder;Liverpool;Obraz;0;1;0;0
+10;Obraz;Fulham;2;2;0;2;0;0;2;2;;Obraz;Fabian Schar;Defender;Newcastle;Obraz;0;0;1;0
+11;Obraz;Leeds;3;2;1;0;1;-4;1;5;;Obraz;Matt O'Riley;Midfielder;Brighton;Obraz;1;0;0;0
+12;Obraz;Liverpool;6;2;2;0;0;5;8;3;;Obraz;Eliezer Mayenda;Striker;Sunderland;Obraz;1;0;0;0
+13;Obraz;Man City;3;2;1;0;1;2;4;2;;Obraz;Omar Alderete;Defender;Sunderland;Obraz;0;1;0;0
+14;Obraz;Man Utd;1;2;0;1;1;-1;1;2;;Obraz;Daniel Ballard;Defender;Sunderland;Obraz;1;0;1;1
+15;Obraz;Newcastle;1;2;0;1;1;-1;2;3;;Obraz;Richarlison;Striker;Tottenham;Obraz;2;1;1;1
+16;Obraz;Forest;4;2;1;1;0;2;4;2;;Obraz;Mohammed Kudus;Midfielder;Tottenham;Obraz;0;2;0;1
+17;Obraz;Sunderland;3;2;1;0;1;1;3;2;;Obraz;Brennan Johnson;Striker;Tottenham;Obraz;2;0;0;0
+18;Obraz;Tottenham;6;2;2;0;0;5;5;0;;Obraz;Pape Matar Sarr;Midfielder;Tottenham;Obraz;0;1;0;0
+19;Obraz;West Ham;0;2;0;0;2;-7;1;8;;Obraz;Wilson Isidor;Striker;Sunderland;Obraz;1;0;0;0
+20;Obraz;Wolves;0;2;0;0;2;-5;0;5;;Obraz;Chemsdine Talbi;Midfielder;Sunderland;Obraz;0;1;0;0
+;;;;;;;;;;;;Obraz;Rodrigo Muniz;Striker;Fulham;Obraz;1;0;0;0
+;;;;;;;;;;;;Obraz;Jan Paul van Hecke;Defender;Brighton;Obraz;0;0;1;1
+;;;;;;;;;;;;Obraz;Erling Haaland;Striker;Man City;Obraz;2;0;1;0
+;;;;;;;;;;;;Obraz;Rico Lewis;Defender;Man City;Obraz;0;1;0;0
+;;;;;;;;;;;;Obraz;Tijani Reijnders;Midfielder;Man City;Obraz;1;1;0;1
+;;;;;;;;;;;;Obraz;Oscar Bobb;Midfielder;Man City;Obraz;0;1;0;0
+;;;;;;;;;;;;Obraz;Rayan Cherki;Midfielder;Man City;Obraz;1;0;0;0
+;;;;;;;;;;;;Obraz;Chris Wood;Striker;Forest;Obraz;2;0;1;1
+;;;;;;;;;;;;Obraz;Dan Ndoye;Midfielder;Forest;Obraz;1;1;0;0
+;;;;;;;;;;;;Obraz;Morgan Gibbs-White;Midfielder;Forest;Obraz;0;1;0;0
+;;;;;;;;;;;;Obraz;Elliot Anderson;Midfielder;Forest;Obraz;0;1;0;0
+;;;;;;;;;;;;Obraz;Igor Thiago;Striker;Brentford;Obraz;1;0;0;0
+;;;;;;;;;;;;Obraz;Reece James;Defender;Chelsea;Obraz;0;0;1;1
+;;;;;;;;;;;;Obraz;Riccardo Calafiori;Defender;Arsenal;Obraz;1;2;0;1
+;;;;;;;;;;;;Obraz;David Raya;Goalkeeper;Arsenal;Obraz;0;0;1;1
+;;;;;;;;;;;;Obraz;Lukas Nmecha;Striker;Leeds;Obraz;1;0;0;0
+;;;;;;;;;;;;Obraz;Gabriel Gudmundsson;Defender;Leeds;Obraz;0;0;1;0
+;;;;;;;;;;;;Obraz;Bruno Fernandes;Midfielder;Man Utd;Obraz;0;0;0;1
+;;;;;;;;;;;;Obraz;Lucas Paqueta;Midfielder;West Ham;Obraz;1;0;0;0
+;;;;;;;;;;;;Obraz;El Hadji Malick Diouf;Midfielder;West Ham;Obraz;0;1;0;0
+;;;;;;;;;;;;Obraz;Joao Pedro;Striker;Chelsea;Obraz;1;2;1;0
+;;;;;;;;;;;;Obraz;Marc Cucurella;Defender;Chelsea;Obraz;0;1;0;0
+;;;;;;;;;;;;Obraz;Pedro Neto;Midfielder;Chelsea;Obraz;1;0;0;0
+;;;;;;;;;;;;Obraz;Enzo Fernandez;Midfielder;Chelsea;Obraz;1;0;0;0
+;;;;;;;;;;;;Obraz;Estevao;Midfielder;Chelsea;Obraz;0;1;0;0
+;;;;;;;;;;;;Obraz;Moises Caicedo;Midfielder;Chelsea;Obraz;1;0;0;0
+;;;;;;;;;;;;Obraz;Trevoh Chalobah;Defender;Chelsea;Obraz;1;0;0;0
+;;;;;;;;;;;;Obraz;Joao Palhinha;Midfielder;Tottenham;Obraz;1;0;1;0
+;;;;;;;;;;;;Obraz;Marcus Tavernier;Midfielder;Bournemouth;Obraz;1;0;1;0
+;;;;;;;;;;;;Obraz;Dango Ouattara;Striker;Brentford;Obraz;1;0;0;0
+;;;;;;;;;;;;Obraz;Josh Cullen;Midfielder;Burnley;Obraz;1;1;1;0
+;;;;;;;;;;;;Obraz;Jaidon Anthony;Midfielder;Burnley;Obraz;1;1;0;0
+;;;;;;;;;;;;Obraz;Michael Kayode;Defender;Brentford;Obraz;0;0;1;0
+;;;;;;;;;;;;Obraz;Jurrien Timber;Defender;Arsenal;Obraz;2;1;1;0
+;;;;;;;;;;;;Obraz;Declan Rice;Midfielder;Arsenal;Obraz;0;1;0;0
+;;;;;;;;;;;;Obraz;Bukayo Saka;Striker;Arsenal;Obraz;1;0;0;0
+;;;;;;;;;;;;Obraz;Viktor Gyokeres;Striker;Arsenal;Obraz;2;0;0;0
+;;;;;;;;;;;;Obraz;Ismaila Sarr;Striker;Crystal Palace;Obraz;1;0;1;0
+;;;;;;;;;;;;Obraz;Daniel Munoz;Midfielder;Crystal Palace;Obraz;0;1;0;0
+;;;;;;;;;;;;Obraz;Callum Hudson-Odoi;Midfielder;Forest;Obraz;1;0;0;0
+;;;;;;;;;;;;Obraz;Iliman Ndiaye;Midfielder;Everton;Obraz;1;0;0;0
+;;;;;;;;;;;;Obraz;Jack Grealish;Midfielder;Everton;Obraz;0;2;0;0
+;;;;;;;;;;;;Obraz;James Garner;Midfielder;Everton;Obraz;1;0;0;0
+;;;;;;;;;;;;Obraz;Jordan Pickford;Goalkeeper;Everton;Obraz;0;0;1;0
+;;;;;;;;;;;;Obraz;Emile Smith Rowe;Midfielder;Fulham;Obraz;1;0;0;0
+;;;;;;;;;;;;Obraz;Alex Iwobi;Midfielder;Fulham;Obraz;0;1;0;0
+;;;;;;;;;;;;Obraz;Matthijs de Ligt;Defender;Man Utd;Obraz;0;0;1;0
+;;;;;;;;;;;;Obraz;Ryan Gravenberch;Midfielder;Liverpool;Obraz;1;0;0;0
+;;;;;;;;;;;;Obraz;Bruno Guimaraes;Midfielder;Newcastle;Obraz;1;0;0;0
+;;;;;;;;;;;;Obraz;Valentino Livramento;Defender;Newcastle;Obraz;0;1;0;0
+;;;;;;;;;;;;Obraz;William Osula;Striker;Newcastle;Obraz;1;0;0;0
+;;;;;;;;;;;;Obraz;Rio Ngumoha;Striker;Liverpool;Obraz;1;0;1;0
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;
